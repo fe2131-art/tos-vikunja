@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Vikunja TOS 7 Docker application.
+# File name MUST be: vikunja.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja 是一款为 TerraMaster NAS 打造的开源待办事项与项目管理应用：在 Web 界面中使用项目、任务、看板、甘特图和提醒。基于 Vikunja 官方 Docker 镜像打包（GNU AGPL v3），内置 SQLite，单个容器即是完整安装。未预创建任何账户，也没有默认密码：首次使用时在 Web 界面注册您的账户。注册保持开放，因此任何能访问该端口的人都可以创建自己的账户——请将其保留在可信的本地网络中，不要暴露到互联网。应用重启时会话会结束，重启后请重新登录。某些可选功能（管理面板、时间跟踪、审计日志、用户邀请）需要付费 Vikunja 许可证，未包含在本包中。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja 是一款為 TerraMaster NAS 打造的開源待辦事項與項目管理應用程式：在 Web 介面中使用項目、任務、看板、甘特圖和提醒。基於 Vikunja 官方 Docker 映像打包（GNU AGPL v3），內置 SQLite，單個容器即是完整安裝。未預先建立任何帳戶，也沒有預設密碼：首次使用時在 Web 介面註冊您的帳戶。註冊保持開放，因此任何能存取該連接埠的人都可以建立自己的帳戶——請將其保留在可信的本地網絡中，不要暴露到互聯網。應用程式重新啟動時工作階段會結束，重新啟動後請重新登入。某些可選功能（管理面板、時間追蹤、審計日誌、用戶邀請）需要付費 Vikunja 授權，未包含在本包中。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja is an open-source to-do and project management app for your TerraMaster NAS: projects, tasks, Kanban boards, Gantt charts and reminders in the web interface. Packaged from the official Vikunja Docker image (GNU AGPL v3) with embedded SQLite, so a single container is a complete installation. No account is pre-created and there is no default password: register your account in the web interface on first use. Registration stays open, so anyone who can reach the port can create their own account — keep it on your trusted local network and do not expose it to the internet. Sessions end when the app restarts, so sign in again after a restart. Some optional features (admin panel, time tracking, audit logs, user invites) need a paid Vikunja license and are not included. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja는 TerraMaster NAS를 위한 오픈소스 할 일 및 프로젝트 관리 앱입니다. 웹 인터페이스에서 프로젝트, 작업, 칸반 보드, 간트 차트, 알림을 사용하세요. 공식 Vikunja Docker 이미지(GNU AGPL v3)를 기반으로 패키징되었으며 SQLite가 내장되어 단일 컨테이너로 완전한 설치가 됩니다. 미리 생성된 계정은 없으며 기본 비밀번호도 없습니다. 처음 사용할 때 웹 인터페이스에서 계정을 등록하세요. 등록이 열려 있어 포트에 접근할 수 있는 누구나 자신의 계정을 만들 수 있습니다. 신뢰할 수 있는 로컬 네트워크에만 두고 인터넷에 노출하지 마세요. 앱이 재시작되면 세션이 종료되므로 재시작 후 다시 로그인하세요. 일부 선택 기능(관리자 패널, 시간 추적, 감사 로그, 사용자 초대)은 유료 Vikunja 라이선스가 필요하며 포함되어 있지 않습니다. 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja は TerraMaster NAS 向けのオープンソースの ToDo・プロジェクト管理アプリです。Web 画面でプロジェクト、タスク、カンバンボード、ガントチャート、リマインダーを利用できます。公式 Vikunja Docker イメージ（GNU AGPL v3）を基にパッケージ化し、SQLite を内蔵するため単一コンテナで完結します。アカウントは事前に作成されておらず、デフォルトパスワードもありません。初回利用時に Web 画面でアカウントを登録してください。登録は開いたままのため、ポートに到達できる人は誰でも自分のアカウントを作成できます。信頼できるローカルネットワーク内でのみ使い、インターネットに公開しないでください。アプリの再起動でセッションは終了するため、再起動後は再度ログインしてください。一部の任意機能（管理パネル、時間追跡、監査ログ、ユーザー招待）は有料の Vikunja ライセンスが必要で、本パッケージには含まれません。データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja ist eine quelloffene App für Aufgaben- und Projektverwaltung für Ihr TerraMaster NAS: Projekte, Aufgaben, Kanban-Boards, Gantt-Diagramme und Erinnerungen in der Weboberfläche. Paketiert aus dem offiziellen Vikunja-Docker-Image (GNU AGPL v3) mit eingebettetem SQLite, sodass ein einziger Container eine vollständige Installation ist. Es ist kein Konto vorkonfiguriert und es gibt kein Standardpasswort: Registrieren Sie Ihr Konto bei der ersten Verwendung in der Weboberfläche. Die Registrierung bleibt offen, sodass jeder, der den Port erreichen kann, ein eigenes Konto erstellen kann — behalten Sie die App in Ihrem vertrauenswürdigen lokalen Netzwerk und stellen Sie sie nicht ins Internet. Sitzungen enden beim Neustart der App, melden Sie sich danach erneut an. Einige optionale Funktionen (Admin-Panel, Zeiterfassung, Audit-Logs, Benutzereinladungen) erfordern eine kostenpflichtige Vikunja-Lizenz und sind nicht enthalten. Daten liegen im TOS-Datenordner; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja est une application open source de gestion de tâches et de projets pour votre NAS TerraMaster : projets, tâches, tableaux Kanban, diagrammes de Gantt et rappels dans l'interface web. Empaqueté à partir de l'image Docker officielle de Vikunja (GNU AGPL v3) avec SQLite intégré, un seul conteneur constitue donc une installation complète. Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut : enregistrez votre compte dans l'interface web lors de la première utilisation. L'inscription reste ouverte, donc toute personne pouvant atteindre le port peut créer son propre compte — gardez-la sur votre réseau local de confiance et ne l'exposez pas à Internet. Les sessions se terminent au redémarrage de l'application, reconnectez-vous après un redémarrage. Certaines fonctions optionnelles (panneau d'administration, suivi du temps, journaux d'audit, invitations d'utilisateurs) nécessitent une licence Vikunja payante et ne sont pas incluses. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste de vos données NAS."
+
+[it-it]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja è un'app open source per attività e gestione dei progetti per il tuo NAS TerraMaster: progetti, attività, bacheche Kanban, diagrammi di Gantt e promemoria nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale di Vikunja (GNU AGPL v3) con SQLite integrato, quindi un singolo contenitore è un'installazione completa. Nessun account è pre-creato e non esiste una password predefinita: registra il tuo account nell'interfaccia web al primo utilizzo. La registrazione resta aperta, quindi chiunque possa raggiungere la porta può creare un proprio account: mantienila nella tua rete locale fidata e non esporla a Internet. Le sessioni terminano al riavvio dell'app, quindi accedi di nuovo dopo un riavvio. Alcune funzioni opzionali (pannello di amministrazione, tracciamento del tempo, registri di controllo, inviti utente) richiedono una licenza Vikunja a pagamento e non sono incluse. I dati sono salvati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja es una aplicación de código abierto de tareas y gestión de proyectos para tu NAS TerraMaster: proyectos, tareas, tableros Kanban, diagramas de Gantt y recordatorios en la interfaz web. Empaquetado desde la imagen Docker oficial de Vikunja (GNU AGPL v3) con SQLite integrado, por lo que un solo contenedor es una instalación completa. No hay ninguna cuenta precreada ni contraseña predeterminada: registra tu cuenta en la interfaz web en el primer uso. El registro permanece abierto, así que cualquiera que pueda acceder al puerto puede crear su propia cuenta: mantenla en tu red local de confianza y no la expongas a Internet. Las sesiones terminan cuando la aplicación se reinicia, así que vuelve a iniciar sesión tras un reinicio. Algunas funciones opcionales (panel de administración, seguimiento de tiempo, registros de auditoría, invitaciones de usuario) necesitan una licencia de pago de Vikunja y no están incluidas. Los datos se guardan en la carpeta de datos de TOS; haz copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "A Vikunja egy nyílt forráskódú teendő- és projektkezelő alkalmazás a TerraMaster NAS-ához: projektek, feladatok, Kanban-táblák, Gantt-diagramok és emlékeztetők a webes felületen. A hivatalos Vikunja Docker-képből csomagolva (GNU AGPL v3), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést ad. Nincs előre létrehozott fiók és nincs alapértelmezett jelszó: első használatkor regisztrálja fiókját a webes felületen. A regisztráció nyitva marad, így bárki, aki eléri a portot, saját fiókot hozhat létre — tartsa megbízható helyi hálózatán, és ne tegye ki az internetre. A munkamenetek az alkalmazás újraindításakor véget érnek, ezért újraindítás után jelentkezzen be újra. Egyes opcionális funkciók (adminisztrációs panel, időkövetés, auditnaplók, felhasználói meghívók) fizetős Vikunja-licencet igényelnek, és nem részei a csomagnak. Az adatok a TOS adatkönyvtárban tárolódnak; mentse őket a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja to otwartoźródłowa aplikacja do zadań i zarządzania projektami dla Twojego NAS TerraMaster: projekty, zadania, tablice Kanban, wykresy Gantta i przypomnienia w interfejsie webowym. Spakowana z oficjalnego obrazu Docker Vikunja (GNU AGPL v3) z wbudowanym SQLite, więc jeden kontener to kompletna instalacja. Nie ma wstępnie utworzonego konta ani domyślnego hasła: zarejestruj swoje konto w interfejsie webowym przy pierwszym użyciu. Rejestracja pozostaje otwarta, więc każdy, kto może dotrzeć do portu, może utworzyć własne konto — trzymaj ją w zaufanej sieci lokalnej i nie wystawiaj do Internetu. Sesje kończą się przy ponownym uruchomieniu aplikacji, więc zaloguj się ponownie po restarcie. Niektóre opcjonalne funkcje (panel administracyjny, śledzenie czasu, dzienniki audytu, zaproszenia użytkowników) wymagają płatnej licencji Vikunja i nie są dołączone. Dane są przechowywane w folderze danych TOS; twórz jego kopię zapasową wraz z resztą danych NAS."
+
+[tr-tr]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja, TerraMaster NAS'ınız için açık kaynaklı bir yapılacaklar ve proje yönetimi uygulamasıdır: web arayüzünde projeler, görevler, Kanban panoları, Gantt grafikleri ve hatırlatıcılar. Gömülü SQLite ile resmi Vikunja Docker görüntüsünden (GNU AGPL v3) paketlenmiştir, bu nedenle tek bir kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap yoktur ve varsayılan parola yoktur: ilk kullanımda hesabınızı web arayüzünde kaydedin. Kayıt açık kalır, bu nedenle bağlantı noktasına ulaşabilen herkes kendi hesabını oluşturabilir — güvenilir yerel ağınızda tutun ve internete açmayın. Uygulama yeniden başladığında oturumlar sona erer, yeniden başlatmanın ardından tekrar giriş yapın. Bazı isteğe bağlı özellikler (yönetici paneli, zaman izleme, denetim günlükleri, kullanıcı davetleri) ücretli bir Vikunja lisansı gerektirir ve dahil değildir. Veriler TOS veri klasöründe saklanır; NAS verilerinizin geri kalanıyla birlikte yedekleyin."
+
+[ru-ru]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja — приложение с открытым исходным кодом для задач и управления проектами для вашего NAS TerraMaster: проекты, задачи, доски Kanban, диаграммы Ганта и напоминания в веб-интерфейсе. Упаковано из официального образа Docker Vikunja (GNU AGPL v3) со встроенным SQLite, поэтому один контейнер — это полная установка. Учётная запись заранее не создана, пароля по умолчанию нет: зарегистрируйте свою учётную запись в веб-интерфейсе при первом использовании. Регистрация остаётся открытой, поэтому любой, кто может достичь порта, может создать собственную учётную запись — держите приложение в доверенной локальной сети и не открывайте его в интернет. Сеансы завершаются при перезапуске приложения, поэтому после перезапуска войдите снова. Некоторые дополнительные функции (панель администратора, учёт времени, журналы аудита, приглашения пользователей) требуют платной лицензии Vikunja и не включены. Данные хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "O Vikunja é uma aplicação de código aberto de tarefas e gestão de projetos para o seu NAS TerraMaster: projetos, tarefas, quadros Kanban, gráficos de Gantt e lembretes na interface web. Empacotado a partir da imagem Docker oficial do Vikunja (GNU AGPL v3) com SQLite incorporado, pelo que um único contentor é uma instalação completa. Não há nenhuma conta pré-criada nem palavra-passe predefinida: registe a sua conta na interface web na primeira utilização. O registo permanece aberto, pelo que qualquer pessoa que consiga aceder à porta pode criar a sua própria conta — mantenha-a na sua rede local de confiança e não a exponha à Internet. As sessões terminam quando a aplicação reinicia, por isso inicie sessão novamente após um reinício. Algumas funções opcionais (painel de administração, registo de tempo, registos de auditoria, convites de utilizadores) necessitam de uma licença paga do Vikunja e não estão incluídas. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja je open-source aplikace pro úkoly a řízení projektů pro váš NAS TerraMaster: projekty, úkoly, Kanban tabule, Ganttovy diagramy a připomenutí ve webovém rozhraní. Zabalená z oficiálního Docker obrazu Vikunja (GNU AGPL v3) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Žádný účet není předem vytvořen a není žádné výchozí heslo: při prvním použití si účet zaregistrujte ve webovém rozhraní. Registrace zůstává otevřená, takže kdokoli, kdo se dostane k portu, si může vytvořit vlastní účet — ponechte ji ve své důvěryhodné místní síti a nevystavujte ji internetu. Relace končí při restartu aplikace, po restartu se tedy přihlaste znovu. Některé volitelné funkce (administrační panel, sledování času, auditní záznamy, pozvánky uživatelů) vyžadují placenou licenci Vikunja a nejsou součástí. Data jsou uložena ve složce dat TOS; zálohujte ji se zbytkem dat NAS."
+
+[da-dk]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja er en open source-app til opgaver og projektstyring til din TerraMaster NAS: projekter, opgaver, Kanban-tavler, Gantt-diagrammer og påmindelser i webgrænsefladen. Pakket fra det officielle Vikunja Docker-image (GNU AGPL v3) med indlejret SQLite, så én container er en komplet installation. Der er ingen forudoprettet konto og ingen standardadgangskode: registrer din konto i webgrænsefladen ved første brug. Registreringen forbliver åben, så enhver, der kan nå porten, kan oprette sin egen konto — hold den på dit betroede lokale netværk og udsæt den ikke for internettet. Sessioner slutter, når appen genstarter, så log ind igen efter en genstart. Nogle valgfrie funktioner (adminpanel, tidsregistrering, revisionslogge, brugerinvitationer) kræver en betalt Vikunja-licens og er ikke inkluderet. Data gemmes i TOS-datamappen; sikkerhedskopier den sammen med resten af dine NAS-data."
+
+[nl-nl]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja is een open-source app voor taken en projectbeheer voor uw TerraMaster NAS: projecten, taken, Kanban-borden, Gantt-grafieken en herinneringen in de webinterface. Verpakt vanuit de officiële Vikunja Docker-image (GNU AGPL v3) met ingebouwde SQLite, zodat één container een volledige installatie is. Er is geen vooraf aangemaakt account en geen standaardwachtwoord: registreer uw account bij het eerste gebruik in de webinterface. Registratie blijft open, dus iedereen die de poort kan bereiken, kan een eigen account aanmaken — houd de app op uw vertrouwde lokale netwerk en stel haar niet bloot aan internet. Sessies eindigen wanneer de app opnieuw start, log na een herstart dus opnieuw in. Sommige optionele functies (beheerpaneel, tijdregistratie, auditlogs, gebruikersuitnodigingen) vereisen een betaalde Vikunja-licentie en zijn niet inbegrepen. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van uw NAS-gegevens."
+
+[nb-no]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja er en åpen kildekode-app for oppgaver og prosjektstyring for din TerraMaster NAS: prosjekter, oppgaver, Kanban-tavler, Gantt-diagrammer og påminnelser i webgrensesnittet. Pakket fra det offisielle Vikunja Docker-bildet (GNU AGPL v3) med innebygd SQLite, så én container er en komplett installasjon. Ingen konto er forhåndsopprettet og det finnes ikke noe standardpassord: registrer kontoen din i webgrensesnittet ved første bruk. Registreringen forblir åpen, så alle som kan nå porten kan opprette sin egen konto — hold den på det betrodde lokalnettet ditt og ikke eksponer den for internett. Økter avsluttes når appen starter på nytt, så logg inn igjen etter en omstart. Noen valgfrie funksjoner (adminpanel, tidsregistrering, revisjonslogger, brukerinvitasjoner) krever en betalt Vikunja-lisens og er ikke inkludert. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene dine."
+
+[sv-se]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja är en app med öppen källkod för uppgifter och projekthantering för din TerraMaster NAS: projekt, uppgifter, Kanban-tavlor, Gantt-diagram och påminnelser i webbgränssnittet. Paketerad från den officiella Vikunja Docker-avbildningen (GNU AGPL v3) med inbäddad SQLite, så en enda container är en komplett installation. Inget konto är förskapat och det finns inget standardlösenord: registrera ditt konto i webbgränssnittet vid första användning. Registreringen förblir öppen, så alla som kan nå porten kan skapa ett eget konto — håll den på ditt betrodda lokala nätverk och exponera den inte mot internet. Sessioner avslutas när appen startar om, så logga in igen efter en omstart. Vissa valfria funktioner (adminpanel, tidsregistrering, granskningsloggar, användarinbjudningar) kräver en betald Vikunja-licens och ingår inte. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av dina NAS-data."
+
+[el-gr]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Το Vikunja είναι μια εφαρμογή ανοιχτού κώδικα για εργασίες και διαχείριση έργων για το TerraMaster NAS σας: έργα, εργασίες, πίνακες Kanban, διαγράμματα Gantt και υπενθυμίσεις στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του Vikunja (GNU AGPL v3) με ενσωματωμένο SQLite, ώστε ένα μόνο κοντέινερ να αποτελεί πλήρη εγκατάσταση. Δεν υπάρχει προκατασκευασμένος λογαριασμός ούτε προεπιλεγμένος κωδικός πρόσβασης: καταχωρήστε τον λογαριασμό σας στη διεπαφή ιστού κατά την πρώτη χρήση. Η εγγραφή παραμένει ανοιχτή, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να δημιουργήσει δικό του λογαριασμό — κρατήστε την στο αξιόπιστο τοπικό σας δίκτυο και μην την εκθέτετε στο διαδίκτυο. Οι συνεδρίες λήγουν όταν η εφαρμογή επανεκκινεί, οπότε συνδεθείτε ξανά μετά από επανεκκίνηση. Ορισμένες προαιρετικές λειτουργίες (πίνακας διαχείρισης, παρακολούθηση χρόνου, αρχεία ελέγχου, προσκλήσεις χρηστών) χρειάζονται πληρωμένη άδεια Vikunja και δεν περιλαμβάνονται. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας."
+
+[ro-ro]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja este o aplicație open-source pentru sarcini și gestionarea proiectelor pentru NAS-ul dvs. TerraMaster: proiecte, sarcini, panouri Kanban, diagrame Gantt și mementouri în interfața web. Ambalată din imaginea Docker oficială Vikunja (GNU AGPL v3) cu SQLite încorporat, astfel încât un singur container este o instalare completă. Nu există niciun cont pre-creat și nicio parolă implicită: înregistrați-vă contul în interfața web la prima utilizare. Înregistrarea rămâne deschisă, astfel încât oricine poate ajunge la port își poate crea propriul cont — păstrați-o în rețeaua locală de încredere și nu o expuneți la internet. Sesiunile se încheie când aplicația repornește, așa că autentificați-vă din nou după o repornire. Unele funcții opționale (panou de administrare, urmărirea timpului, jurnale de audit, invitații de utilizatori) necesită o licență Vikunja plătită și nu sunt incluse. Datele sunt stocate în folderul de date TOS; faceți-i copie de rezervă împreună cu restul datelor NAS."
+
+[th-th]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja เป็นแอปโอเพนซอร์สสำหรับงานและการจัดการโครงการสำหรับ TerraMaster NAS ของคุณ: โครงการ งาน กระดาน Kanban แผนภูมิ Gantt และการเตือนความจำในอินเทอร์เฟซเว็บ บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Vikunja (GNU AGPL v3) พร้อม SQLite ในตัว ดังนั้นคอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์ ไม่มีบัญชีที่สร้างไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น: ลงทะเบียนบัญชีของคุณในอินเทอร์เฟซเว็บเมื่อใช้ครั้งแรก การลงทะเบียนยังคงเปิดอยู่ ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถสร้างบัญชีของตนเองได้ — เก็บไว้ในเครือข่ายท้องถิ่นที่เชื่อถือได้และอย่าเปิดเผยต่ออินเทอร์เน็ต เซสชันจะสิ้นสุดเมื่อแอปเริ่มใหม่ ดังนั้นลงชื่อเข้าใช้อีกครั้งหลังเริ่มใหม่ ฟีเจอร์เสริมบางอย่าง (แผงผู้ดูแลระบบ การติดตามเวลา บันทึกการตรวจสอบ คำเชิญผู้ใช้) ต้องใช้ใบอนุญาต Vikunja แบบชำระเงินและไม่รวมอยู่ ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือของคุณ"
+
+[vi-vn]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja là ứng dụng mã nguồn mở về công việc và quản lý dự án cho NAS TerraMaster của bạn: dự án, công việc, bảng Kanban, biểu đồ Gantt và nhắc nhở trong giao diện web. Được đóng gói từ hình ảnh Docker chính thức của Vikunja (GNU AGPL v3) với SQLite tích hợp, vì vậy một vùng chứa duy nhất là một cài đặt hoàn chỉnh. Không có tài khoản nào được tạo trước và không có mật khẩu mặc định: đăng ký tài khoản của bạn trong giao diện web khi sử dụng lần đầu. Đăng ký vẫn mở, vì vậy bất kỳ ai có thể truy cập cổng đều có thể tạo tài khoản riêng — hãy giữ nó trong mạng cục bộ đáng tin cậy của bạn và không phơi bày ra internet. Phiên kết thúc khi ứng dụng khởi động lại, vì vậy hãy đăng nhập lại sau khi khởi động lại. Một số tính năng tùy chọn (bảng quản trị, theo dõi thời gian, nhật ký kiểm tra, lời mời người dùng) cần giấy phép Vikunja trả phí và không được bao gồm. Dữ liệu được lưu trong thư mục dữ liệu TOS; sao lưu cùng với phần còn lại của dữ liệu NAS của bạn."
+
+[id-id]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja adalah aplikasi sumber terbuka untuk tugas dan manajemen proyek untuk NAS TerraMaster Anda: proyek, tugas, papan Kanban, bagan Gantt, dan pengingat di antarmuka web. Dikemas dari image Docker resmi Vikunja (GNU AGPL v3) dengan SQLite tertanam, sehingga satu kontainer adalah instalasi yang lengkap. Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default: daftarkan akun Anda di antarmuka web saat pertama kali digunakan. Pendaftaran tetap terbuka, sehingga siapa pun yang dapat mencapai port dapat membuat akunnya sendiri — simpan di jaringan lokal tepercaya Anda dan jangan mengeksposnya ke internet. Sesi berakhir saat aplikasi dimulai ulang, jadi masuk lagi setelah memulai ulang. Beberapa fitur opsional (panel admin, pelacakan waktu, log audit, undangan pengguna) memerlukan lisensi Vikunja berbayar dan tidak termasuk. Data disimpan di folder data TOS; cadangkan bersama data NAS Anda lainnya."
+
+[ar-sa]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja هو تطبيق مفتوح المصدر للمهام وإدارة المشاريع لجهاز TerraMaster NAS الخاص بك: المشاريع والمهام ولوحات Kanban ومخططات Gantt والتذكيرات في واجهة الويب. مُعبأ من صورة Docker الرسمية لـ Vikunja (GNU AGPL v3) مع SQLite مدمج، لذا فإن حاوية واحدة هي تثبيت كامل. لا يوجد حساب مُنشأ مسبقًا ولا كلمة مرور افتراضية: سجّل حسابك في واجهة الويب عند الاستخدام الأول. يبقى التسجيل مفتوحًا، لذا يمكن لأي شخص يصل إلى المنفذ إنشاء حسابه الخاص — احتفظ به على شبكتك المحلية الموثوقة ولا تعرّضه للإنترنت. تنتهي الجلسات عند إعادة تشغيل التطبيق، لذا سجّل الدخول مرة أخرى بعد إعادة التشغيل. تحتاج بعض الميزات الاختيارية (لوحة الإدارة، تتبع الوقت، سجلات التدقيق، دعوات المستخدمين) إلى ترخيص Vikunja مدفوع وغير مضمّنة. تُحفظ البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Vikunja"
+auth = "__PUBLISHER__"
+descript = "Vikunja היא אפליקציית קוד פתוח למשימות ולניהול פרויקטים עבור ה-NAS של TerraMaster: פרויקטים, משימות, לוחות Kanban, תרשימי Gantt ותזכורות בממשק האינטרנט. ארוזה מתמונת Docker הרשמית של Vikunja (GNU AGPL v3) עם SQLite מובנה, כך שמכולה אחת היא התקנה מלאה. אין חשבון שנוצר מראש ואין סיסמת ברירת מחדל: רשמו את החשבון שלכם בממשק האינטרנט בשימוש הראשון. ההרשמה נשארת פתוחה, כך שכל מי שיכול להגיע לפורט יכול ליצור חשבון משלו — שמרו אותה ברשת המקומית המהימנה שלכם ואל תחשפו אותה לאינטרנט. הפעלות מסתיימות כאשר האפליקציה מופעלת מחדש, לכן התחברו שוב לאחר הפעלה מחדש. תכונות אופציונליות מסוימות (לוח ניהול, מעקב זמן, יומני ביקורת, הזמנות משתמשים) דורשות רישיון Vikunja בתשלום ואינן כלולות. הנתונים נשמרים בתיקיית הנתונים של TOS; גבו אותה יחד עם שאר נתוני ה-NAS שלכם."

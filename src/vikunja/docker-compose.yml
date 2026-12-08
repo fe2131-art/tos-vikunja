@@ -1,0 +1,68 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Vikunja image, latest stable release 2.8.0.
+    # The API and the web frontend are bundled into one binary
+    # in one container (scratch image, no shell).
+    image: vikunja/vikunja:2.8.0
+    container_name: __APP_ID__
+    hostname: vikunja
+    restart: unless-stopped
+    volumes:
+      # Official layout: the embedded SQLite database lives in
+      # /db (VIKUNJA_DATABASE_PATH=/db/vikunja.db is baked into
+      # the image) and uploaded files in /app/vikunja/files.
+      # Both are subfolders of the one TOS data folder. Back
+      # the whole folder up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data/db:/db
+      - /Volume1/DockerAppData/__APP_ID__/data/files:/app/vikunja/files
+    # Web interface only (port 3456 inside the container).
+    ports:
+      - "18124:3456"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - VIKUNJA_SERVICE_TIMEZONE=${TZ:-Asia/Shanghai}
+      # Vikunja refuses to start with CORS enabled and no
+      # public URL set, and a NAS package cannot know the
+      # NAS's LAN address in advance. The bundled frontend is
+      # served from the same origin, so it needs no CORS;
+      # upstream documents VIKUNJA_CORS_ENABLE=false as the
+      # way to run without a public URL. No config file and
+      # no fixed secret are packaged.
+      - VIKUNJA_CORS_ENABLE=false
+    # The image declares USER 1000; pinning 1000:1000 keeps
+    # files in the TOS data folder owned by the NAS admin
+    # user (same choice as actual-budget and copyparty).
+    user: "1000:1000"
+    # No command: override — the image Entrypoint
+    # (/app/vikunja/vikunja) boots the server as-is.
+    # No credentials are packaged and no account is
+    # pre-created: registration is enabled by default and
+    # the user registers in the web interface on first use.
+    # Registration stays open in this package, so anyone who
+    # can reach the port can create their own account; the
+    # .lang discloses this in all 26 languages and tells the
+    # user to keep the app on a trusted local network. The
+    # JWT secret is generated randomly at each startup by
+    # upstream design (no fixed secret is baked in), so
+    # sessions end on restart and users sign in again; the
+    # .lang discloses that too. Optional license-gated
+    # features (admin panel, time tracking, audit logs, user
+    # invites) need a paid Vikunja license and are not
+    # included; the core is fully functional without one.
+    healthcheck:
+      # Scratch image: no shell, curl or wget. The only
+      # executable is the vikunja binary itself, and upstream
+      # ships a healthcheck subcommand that pings the
+      # database (the beszel self-probe pattern).
+      test: ["CMD", "/app/vikunja/vikunja", "healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18124
+    protocol: http
