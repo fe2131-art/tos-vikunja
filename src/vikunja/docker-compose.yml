@@ -9,20 +9,34 @@ services:
     container_name: __APP_ID__
     hostname: vikunja
     restart: unless-stopped
+    # Mount rework 2.8.0-1 (wave231 GREEN, D18 fix): the TOS data
+    # folder is mounted once at /data and Vikunja itself creates
+    # its files/ and database under it as uid 1000 (see env
+    # VIKUNJA_SERVICE_ROOTPATH / VIKUNJA_DATABASE_PATH below).
+    # The old subfolder mounts (data/db:/db and
+    # data/files:/app/vikunja/files) are gone: Docker creates a
+    # missing bind source as root:root 755, so uid 1000 could
+    # not write and the server died at startup (D18, wave207).
+    # Back the whole folder up with the rest of the NAS data.
     volumes:
-      # Official layout: the embedded SQLite database lives in
-      # /db (VIKUNJA_DATABASE_PATH=/db/vikunja.db is baked into
-      # the image) and uploaded files in /app/vikunja/files.
-      # Both are subfolders of the one TOS data folder. Back
-      # the whole folder up with the rest of the NAS data.
-      - /Volume1/DockerAppData/__APP_ID__/data/db:/db
-      - /Volume1/DockerAppData/__APP_ID__/data/files:/app/vikunja/files
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Web interface only (port 3456 inside the container).
     ports:
       - "18124:3456"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
       - VIKUNJA_SERVICE_TIMEZONE=${TZ:-Asia/Shanghai}
+      # Mount rework 2.8.0-1 (wave231 GREEN, D18 fix): move the
+      # service rootpath onto the mounted TOS data folder so
+      # Vikunja itself creates files/ (files.basepath defaults
+      # to ./files, relative to the rootpath) and the SQLite
+      # database there as uid 1000. The image bakes
+      # VIKUNJA_SERVICE_ROOTPATH=/app/vikunja/ and
+      # VIKUNJA_DATABASE_PATH=/db/vikunja.db, so both must be
+      # overridden here; upstream viper AutomaticEnv honours
+      # them (go-vikunja/vikunja v2.8.0, config.go).
+      - VIKUNJA_SERVICE_ROOTPATH=/data
+      - VIKUNJA_DATABASE_PATH=/data/vikunja.db
       # Vikunja refuses to start with CORS enabled and no
       # public URL set, and a NAS package cannot know the
       # NAS's LAN address in advance. The bundled frontend is
